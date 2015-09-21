@@ -23,7 +23,7 @@ The main styling for the theme is placed in custom.css. Liferay automatically in
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program-vgr-rp-theme/wiki/css-files.png)
 
-The custom.css file is structured in main sections and sub-sections. The structure is defined in top of the file together with color definitions and other comments. Each main section starts with an equal sign (?#"). Since css typically does not contain equal signs, one can easily jump through the section by searching for ?".
+The custom.css file is structured in main sections and sub-sections. The structure is defined in top of the file together with color definitions and other comments. Each main section starts with an equal sign (“#"). Since css typically does not contain equal signs, one can easily jump through the section by searching for “".
 
 ![](https://github.com/Vastra-Gotalandsregionen/oppna-program-vgr-rp-theme/wiki/custom-css-structure.png)
 
@@ -80,8 +80,8 @@ The main template is the portal_normal.vm file. This template contains the overa
 Finally, init_custom.vm includes custom settings and velocity variable definitions that are used by other templates.
 
 ##Configurations
-The liferay-look-and-feel.xml in WEB-INF defines two themes: ?regionportalen-theme" and ?regionportalen-theme-no-hide". When deployed, two themes are installed in Liferay. Both themes, however, share the same files. The difference between the two themes is whether sidebar toggle (show/hide) is allowed or not.
+The liferay-look-and-feel.xml in WEB-INF defines two themes: “regionportalen-theme" and “regionportalen-theme-no-hide". When deployed, two themes are installed in Liferay. Both themes, however, share the same files. The difference between the two themes is whether sidebar toggle (show/hide) is allowed or not.
 
-If sidebar toggle is allowed (as with the case of the theme with id ?regionportalen theme"), the global javascript variable vgrGlobal.hideSidbar is defined to true in portal_normal.vm. This variable is used in the vgr-novus-module to activate toggling of the sidebar.
+If sidebar toggle is allowed (as with the case of the theme with id “regionportalen theme"), the global javascript variable vgrGlobal.hideSidbar is defined to true in portal_normal.vm. This variable is used in the vgr-novus-module to activate toggling of the sidebar.
 
 (1) A merged/adapted version of Liferay's Maven support plugin was actually used. The used version is compiled from the Maven support pluging for Liferay 6.0 and Liferay 6.1.
